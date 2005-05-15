@@ -157,7 +157,6 @@
 - [Art. 143. · Indennita' di espropriazione](art-143.md)
 - [Sezione II Misure contro la pirateria](altro/chp_XI.md)
 - [Art. 144. · Atti di pirateria](art-144.md)
-- [Art. 145. · Comitato Nazionale Anti contraffazione](art-145.md)
 - [Art. 146. · Interventi contro la pirateria](art-146.md)
 - [Capo IV ACQUISTO E MANTENIMENTO DEI DIRITTI DI PROPRIETA' INDUSTRIALE E RELATIVE PROCEDURE Sezione I Domande in generale](altro/chp_XII.md)
 - [Art. 147. · Deposito delle domande e delle istanze](art-147.md)
