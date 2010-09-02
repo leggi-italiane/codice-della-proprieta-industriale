@@ -1,1 +1,1 @@
-## Sezione II Osservazioni sui marchi d'impresa e opposizioni alla registrazione dei marchi
+## Capo IV ACQUISTO E MANTENIMENTO DEI DIRITTI DI PROPRIETA' INDUSTRIALE E RELATIVE PROCEDURE Sezione I Domande in generale
