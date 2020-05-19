@@ -242,7 +242,6 @@
 - [Sezione III Pubblicita'](altro/chp_XVI.md)
 - [Art. 185. · Raccolta dei titoli di proprieta' industriale](art-185.md)
 - [Art. 185-bis. · (Registro speciale dei marchi storici di interesse nazionale).](art-185-bis.md)
-- [Art. 185-ter. · (Valorizzazione dei marchi storici nelle crisi d'impresa)](art-185-ter.md)
 - [Art. 186. · Visioni e pubblicazioni](art-186.md)
 - [Art. 187. · Bollettino ufficiale dei marchi d'impresa](art-187.md)
 - [Art. 188. · Bollettino ufficiale delle nuove varieta' vegetali](art-188.md)
