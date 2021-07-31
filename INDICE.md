@@ -80,6 +80,7 @@
 - [Art. 68. · Limitazioni del diritto di brevetto](art-068.md)
 - [Art. 69. · Onere di attuazione](art-069.md)
 - [Art. 70. · Licenza obbligatoria per mancata attuazione](art-070.md)
+- [Art. 70-bis. · (Licenza obbligatoria in caso di emergenza nazionale sanitaria).](art-070-bis.md)
 - [Art. 71. · Brevetto dipendente](art-071.md)
 - [Art. 72. · Disposizioni comuni](art-072.md)
 - [Art. 73. · Revoca della licenza obbligatoria](art-073.md)
