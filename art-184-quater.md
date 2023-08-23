@@ -1,10 +1,10 @@
-## Art. 184-quater. · (Esame della domanda di decadenza o di nullita' e decisioni).
+## Art. 184-quater. · (Esame della domanda di decadenza o di nullita' e decisioni)
 
-1. Se la domanda di decadenza o di nullita' e' ricevibile e ammissibile l'Ufficio italiano brevetti e marchi invia una comunicazione alle parti informandole dell'inizio della fase in contraddittorio del procedimento di decadenza o nullita' e invitando il titolare del marchio a depositare osservazioni entro un termine stabilito. Le osservazioni depositate dalle parti sono comunicate all'altra parte dall'Ufficio italiano brevetti e marchi.
+1. L'Ufficio italiano brevetti e marchi, verificate la ricevibilita' e l'ammissibilita' dell'istanza di decadenza o di nullita', comunica detta istanza alle parti con l'avviso della facolta' di raggiungere un accordo di conciliazione entro due mesi dalla data della comunicazione, prorogabili, su istanza comune delle parti, fino al termine massimo di un anno.
 
-2. Alla comunicazione di cui al comma 1 indirizzata al titolare del marchio e' allegata copia dell'istanza di decadenza o nullita' e qualsiasi documento presentato dal richiedente.
+2. Alla comunicazione prevista dal comma 1 e' allegata copia dell'istanza di decadenza o di nullita'.
 
-3. Nel corso del procedimento di decadenza o nullita' l'Ufficio italiano brevetti e marchi puo', in ogni momento, assegnare alle parti un termine per produrre ulteriori documenti o svolgere deduzioni od osservazioni in funzione delle allegazioni, deduzioni ed osservazioni delle altre parti.
+3. In assenza di accordo ai sensi del comma 1, il titolare del marchio di cui e' chiesta la decadenza o la nullita' puo' presentare per iscritto le proprie deduzioni entro il termine di sessanta giorni dalla data di ricezione della comunicazione
 
 4. In caso di piu' istanze di decadenza o nullita' relative allo stesso marchio, le domande successive alla prima sono riunite a questa.
 
@@ -12,4 +12,4 @@
 
 6. L'Ufficio italiano brevetti e marchi, con il provvedimento di cui al comma 5, pone a carico della parte soccombente il rimborso delle spese a favore dell'altra parte e ne liquida l'ammontare insieme alle spese di rappresentanza professionale nel procedimento, nella misura massima individuata con decreto del Ministero dello sviluppo economico.
 
-7. I provvedimenti che accertano la decadenza o dichiarano la nullita' della registrazione o trasferiscono la titolarita' della registrazione di un marchio sono annotati nel registro
+7. I provvedimenti che accertano la decadenza o dichiarano la nullita' della registrazione o trasferiscono la titolarita' della registrazione di un marchio sono annotati nel registro.

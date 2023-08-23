@@ -1,6 +1,6 @@
-## Art. 136-quinquies. · (Fase preliminare all'udienza di trattazione).
+## Art. 136-quinquies. · (Fase preliminare all'udienza di trattazione)
 
-1. La segreteria da' comunicazione alle parti costituite della data dell'udienza di trattazione almeno quaranta giorni liberi prima della stessa.
+1. La segreteria da' comunicazione alle parti costituite della data dell'udienza di trattazione almeno trenta giorni liberi prima della stessa.
 
 2. Uguale avviso deve essere dato quando la trattazione sia stata rinviata dal Presidente in caso di giustificato impedimento del relatore, che non possa essere sostituito, o di alcuna delle parti.
 
