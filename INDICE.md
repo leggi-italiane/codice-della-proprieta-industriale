@@ -197,7 +197,7 @@
 - [Art. 152. · Requisiti della domanda internazionale](art-152.md)
 - [Art. 153. · Segretezza della domanda internazionale](art-153.md)
 - [Art. 154. · Trasmissione della domanda internazionale](art-154.md)
-- [Art. 155. · Deposito di domande internazionali di disegni e modelli](art-155.md)
+- [Art. 155. · (Deposito di domande internazionali di disegni e modelli).](art-155.md)
 - [Art. 156. · Domanda di registrazione di marchio](art-156.md)
 - [Art. 157.](art-157.md)
 - [Art. 158. · Divisione della domanda di registrazione di marchio](art-158.md)
